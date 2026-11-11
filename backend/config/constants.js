@@ -1,0 +1,31 @@
+const VEHICLE_STATUS = {
+  AVAILABLE: "AVAILABLE",
+  RENTED: "RENTED",
+  INACTIVE: "INACTIVE",
+};
+
+const RENTAL_STATUS = {
+  ACTIVE: "ACTIVE",
+  COMPLETED: "COMPLETED",
+  CANCELLED: "CANCELLED",
+};
+
+const PAYMENT_METHOD = {
+  CASH: "Cash",
+  UPI: "UPI",
+  CARD: "Card",
+  BANK_TRANSFER: "Bank Transfer",
+  OTHER: "Other",
+};
+
+const VEHICLE_TYPE = {
+  FIVE_SEATER: "5-Seater",
+  SEVEN_SEATER: "7-Seater",
+};
+
+module.exports = {
+  VEHICLE_STATUS,
+  RENTAL_STATUS,
+  PAYMENT_METHOD,
+  VEHICLE_TYPE,
+};
